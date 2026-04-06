@@ -55,7 +55,7 @@
   },
   "devDependencies": {
     "@babel/preset-env": "^7.26.0",
-    "@vitest/ui": "^1.6.0",
+    "@vitest/ui": "^4.1.2",
     "@vue/cli-plugin-babel": "^5.0.8",
     "@vue/cli-plugin-eslint": "^5.0.8",
     "@vue/cli-plugin-pwa": "^5.0.8",
